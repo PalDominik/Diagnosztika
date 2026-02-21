@@ -1,0 +1,14 @@
+C:\Users\Diák\Desktop\feltöldentő\Diagnosztika\bin\Debug\net9.0\Diagnosztika.exe
+C:\Users\Diák\Desktop\feltöldentő\Diagnosztika\bin\Debug\net9.0\Diagnosztika.deps.json
+C:\Users\Diák\Desktop\feltöldentő\Diagnosztika\bin\Debug\net9.0\Diagnosztika.runtimeconfig.json
+C:\Users\Diák\Desktop\feltöldentő\Diagnosztika\bin\Debug\net9.0\Diagnosztika.dll
+C:\Users\Diák\Desktop\feltöldentő\Diagnosztika\bin\Debug\net9.0\Diagnosztika.pdb
+C:\Users\Diák\Desktop\feltöldentő\Diagnosztika\obj\Debug\net9.0\Diagnosztika.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Diák\Desktop\feltöldentő\Diagnosztika\obj\Debug\net9.0\Diagnosztika.AssemblyInfoInputs.cache
+C:\Users\Diák\Desktop\feltöldentő\Diagnosztika\obj\Debug\net9.0\Diagnosztika.AssemblyInfo.cs
+C:\Users\Diák\Desktop\feltöldentő\Diagnosztika\obj\Debug\net9.0\Diagnosztika.csproj.CoreCompileInputs.cache
+C:\Users\Diák\Desktop\feltöldentő\Diagnosztika\obj\Debug\net9.0\Diagnosztika.dll
+C:\Users\Diák\Desktop\feltöldentő\Diagnosztika\obj\Debug\net9.0\refint\Diagnosztika.dll
+C:\Users\Diák\Desktop\feltöldentő\Diagnosztika\obj\Debug\net9.0\Diagnosztika.pdb
+C:\Users\Diák\Desktop\feltöldentő\Diagnosztika\obj\Debug\net9.0\Diagnosztika.genruntimeconfig.cache
+C:\Users\Diák\Desktop\feltöldentő\Diagnosztika\obj\Debug\net9.0\ref\Diagnosztika.dll
